@@ -1,0 +1,19 @@
+{
+  "name": "theletters",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A minimal publishing platform for essays, poetry, and long-form writing.",
+  "scripts": {
+    "dev": "netlify dev",
+    "test": "node test/api.test.js"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^0.10.4",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.2.12",
+    "netlify-cli": "^17.36.1"
+  }
+}
